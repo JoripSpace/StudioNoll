@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "slug": "studio-noll",
+  "name": "스튜디오 놀",
+  "version": "1.0.0",
+  "description": "안녕하세요. 브랜드의 첫인상부터 손에 닿는 패키지까지 디자인하는 스튜디오 놀입니다.",
+  "category": "portfolio",
+  "source_root": ".",
+  "default_ref": "main",
+  "manifest_path": "joripspace-template.json"
+}
