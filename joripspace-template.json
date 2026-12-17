@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "slug": "studio-noll",
-  "name": "스튜디오 놀",
-  "version": "1.0.0",
-  "description": "안녕하세요. 브랜드의 첫인상부터 손에 닿는 패키지까지 디자인하는 스튜디오 놀입니다.",
+  "name": "조립디자인스튜디오",
+  "version": "1.0.1",
+  "description": "디자인 스튜디오와 프리랜서를 위한 포트폴리오 홈페이지 템플릿입니다. 작업 사례와 제작 과정을 소개하고 프로젝트 문의를 받으세요.",
   "category": "portfolio",
   "source_root": ".",
   "default_ref": "main",

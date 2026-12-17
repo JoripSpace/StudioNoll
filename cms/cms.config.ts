@@ -1,7 +1,7 @@
 export const cmsConfig = {
   id: 'studio-noll',
-  name: 'Studio Noll · JoripCMS',
-  adminTitle: 'Studio Noll · JoripCMS',
+  name: 'Jorip Studio · JoripCMS',
+  adminTitle: 'Jorip Studio · JoripCMS',
   adminDescription: '홈페이지 운영 및 콘텐츠 관리',
   adminBaseUrl: 'https://studio-noll.joripspace.run/admin',
   emailDomain: 'studio-noll.joripspace.run',
